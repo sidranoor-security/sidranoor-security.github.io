@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Sidra Noor - Cybersecurity Professional specializing in Network Security, Vulnerability Assessment, Security Monitoring and Defensive Security.">
+
+<meta name="keywords" content="Cybersecurity, Network Security, Vulnerability Assessment, Security Monitoring, SOC, Nmap, Wireshark, Wazuh, Kali Linux">
+
+<title>Sidra Noor | Cybersecurity Professional</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #07111f;
+    color: #e8f0f7;
+    line-height: 1.6;
+}
+
+/* NAVIGATION */
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(7,17,31,0.96);
+    border-bottom: 1px solid #18334d;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #38d9c3;
+    letter-spacing: 1px;
+}
+
+nav a {
+    color: #c9d6e2;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #38d9c3;
+}
+
+/* HERO */
+.hero {
+    min-height: 88vh;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    background:
+        radial-gradient(circle at 80% 30%, #123b52 0%, transparent 35%),
+        #07111f;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.badge {
+    display: inline-block;
+    border: 1px solid #38d9c3;
+    color: #38d9c3;
+    padding: 7px 14px;
+    border-radius: 30px;
+    font-size: 13px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+h1 {
+    font-size: clamp(42px, 7vw, 78px);
+    line-height: 1.05;
+    margin-bottom: 20px;
+}
+
+.highlight {
+    color: #38d9c3;
+}
+
+.hero p {
+    max-width: 700px;
+    color: #aebdca;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 8px;
+    background: #38d9c3;
+    color: #07111f;
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
+
+.btn.secondary {
+    background: transparent;
+    color: #38d9c3;
+    border: 1px solid #38d9c3;
+}
+
+/* SECTIONS */
+section {
+    padding: 80px 8%;
+}
+
+.section-title {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.section-subtitle {
+    color: #91a4b5;
+    margin-bottom: 35px;
+}
+
+/* CARDS */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #0c1a2a;
+    border: 1px solid #18334d;
+    border-radius: 14px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #38d9c3;
+}
+
+.card h3 {
+    color: #38d9c3;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #aebdca;
+    font-size: 14px;
+}
+
+/* SKILLS */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill {
+    background: #0c1a2a;
+    border: 1px solid #21445d;
+    padding: 10px 16px;
+    border-radius: 30px;
+    color: #cfe0eb;
+    font-size: 14px;
+}
+
+.skill:hover {
+    border-color: #38d9c3;
+    color: #38d9c3;
+}
+
+/* PROJECT */
+.project {
+    border-left: 3px solid #38d9c3;
+}
+
+/* CONTACT */
+.contact {
+    text-align: center;
+    background: #091827;
+}
+
+.contact p {
+    color: #aebdca;
+    max-width: 650px;
+    margin: 0 auto 25px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #718596;
+    font-size: 13px;
+    border-top: 1px solid #18334d;
+}
+
+/* MOBILE */
+@media (max-width: 700px) {
+
+    nav {
+        padding: 15px 5%;
+    }
+
+    nav div:last-child {
+        display: none;
+    }
+
+    .hero,
+    section {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .hero {
+        min-height: 80vh;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+
+    <div class="logo">
+        SIDRA NOOR
+    </div>
+
+    <div>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+</nav>
+
+
+<!-- HERO SECTION -->
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="badge">
+            CYBERSECURITY PROFESSIONAL
+        </span>
+
+        <h1>
+            Securing Networks.<br>
+            <span class="highlight">
+                Reducing Risk.
+            </span>
+        </h1>
+
+        <p>
+            I help businesses identify security weaknesses,
+            assess network exposure, and strengthen their
+            cybersecurity posture through practical security
+            assessments and monitoring.
+        </p>
+
+        <a href="#contact" class="btn">
+            Work With Me
+        </a>
+
+        <a href="#projects" class="btn secondary">
+            View Projects
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section id="about">
+
+    <h2 class="section-title">
+        About Me
+    </h2>
+
+    <p class="section-subtitle">
+        Practical cybersecurity with a security-first mindset.
+    </p>
+
+    <div class="card">
+
+        <p>
+            I am a cybersecurity professional focused on
+            defensive security, network security assessment,
+            vulnerability identification and security monitoring.
+            My practical learning includes hands-on cybersecurity
+            labs, network analysis and security tools.
+        </p>
+
+        <br>
+
+        <p>
+            I focus on producing clear findings and actionable
+            recommendations that help organizations understand
+            and improve their security posture.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- SERVICES -->
+<section id="services">
+
+    <h2 class="section-title">
+        Security Services
+    </h2>
+
+    <p class="section-subtitle">
+        Practical security support for businesses and organizations.
+    </p>
+
+    <div class="grid">
+
+        <div class="card">
+
+            <h3>
+                Network Security Assessment
+            </h3>
+
+            <p>
+                Identify exposed services, network weaknesses
+                and potential security risks within authorized
+                environments.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>
+                Vulnerability Assessment
+            </h3>
+
+            <p>
+                Discover and document security weaknesses and
+                provide practical remediation recommendations.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>
+                Security Monitoring
+            </h3>
+
+            <p>
+                Analyze security events and logs to help identify
+                suspicious activity and potential threats.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>
+                Security Reporting
+            </h3>
+
+            <p>
+                Deliver clear technical findings with risk context,
+                evidence and recommended security improvements.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS -->
+<section id="skills">
+
+    <h2 class="section-title">
+        Tools & Technologies
+    </h2>
+
+    <p class="section-subtitle">
+        Hands-on security tools and technologies.
+    </p>
+
+    <div class="skills">
+
+        <span class="skill">Kali Linux</span>
+
+        <span class="skill">Nmap</span>
+
+        <span class="skill">Wireshark</span>
+
+        <span class="skill">Wazuh</span>
+
+        <span class="skill">Networking</span>
+
+        <span class="skill">Security Monitoring</span>
+
+        <span class="skill">Vulnerability Assessment</span>
+
+        <span class="skill">Linux</span>
+
+        <span class="skill">TryHackMe</span>
+
+        <span class="skill">SIEM</span>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS -->
+<section id="projects">
+
+    <h2 class="section-title">
+        Featured Project
+    </h2>
+
+    <p class="section-subtitle">
+        Practical cybersecurity work.
+    </p>
+
+    <div class="card project">
+
+        <h3>
+            Internal Network Security Assessment
+        </h3>
+
+        <p>
+            A practical security assessment focused on identifying
+            exposed services, analyzing network security, discovering
+            vulnerabilities and documenting actionable remediation
+            recommendations.
+        </p>
+
+        <br>
+
+        <p>
+            <strong>Focus:</strong>
+            Network Discovery • Service Enumeration •
+            Vulnerability Identification • Security Analysis •
+            Reporting
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- CERTIFICATIONS -->
+<section>
+
+    <h2 class="section-title">
+        Certifications & Training
+    </h2>
+
+    <p class="section-subtitle">
+        Continuous hands-on cybersecurity learning.
+    </p>
+
+    <div class="grid">
+
+        <div class="card">
+
+            <h3>
+                Cisco Networking & Cybersecurity
+            </h3>
+
+            <p>
+                Cybersecurity and networking training through
+                Cisco learning programs.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>
+                TryHackMe
+            </h3>
+
+            <p>
+                Hands-on cybersecurity labs covering networking,
+                defensive security, offensive security and
+                security analysis.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+
+    <h2 class="section-title">
+        Let's Work Together
+    </h2>
+
+    <p>
+        Looking for practical cybersecurity support, security
+        assessment or vulnerability analysis? Let's discuss
+        your security requirements.
+    </p>
+
+    <a
+        class="btn"
+        href="mailto:sidranoor124528@gmail.com"
+    >
+        Contact Me
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+    © 2026 Sidra Noor · Cybersecurity Professional
+
+</footer>
+
+
+</body>
+</html>
